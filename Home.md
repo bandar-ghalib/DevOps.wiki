@@ -54,7 +54,24 @@ How to create a storage?
 ### Lab 6: Create a VM using an ARM Template
     az group deployment create -g MyResourceGroup --template-file azuredeploy.json \
     --parameters "{ \"location\": { \"value\": \"westus\" } }"
+
     git clone https://github.com/Azure/azure-quickstart-templates    
+
+    cd azure-quickstart-templates
+
+    az resource list
+
+    az resource list --resource-group DevOp
+
+    cd 101-vm-simple-linux/
+
+    cat azuredeploy.json
+
+You can change the parameters in this file:
+    cat azuredeploy.parameters.json
+
+    az group deployment create -g DevOps --template-file azuredeploy.json --parameters azuredeploy.parameters.json
+
 
 
 ### Lab 7: Azure DNS
