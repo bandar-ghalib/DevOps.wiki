@@ -68,6 +68,7 @@ How to create a storage?
     cat azuredeploy.json
 
 You can change the parameters in this file:
+    
     cat azuredeploy.parameters.json
 
     az group deployment create -g DevOps --template-file azuredeploy.json --parameters azuredeploy.parameters.json
