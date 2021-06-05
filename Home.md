@@ -33,6 +33,7 @@ How to create
 Task :
 How to create a storage?
 
+### Lab 0: Install Azure CLI on MacOS
 
 ### Lab 1: Work with Azure PowerShell 
 
