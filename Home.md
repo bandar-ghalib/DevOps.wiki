@@ -48,6 +48,8 @@ How to create a storage?
 ### Lab 5: Backup a Database to a Blob Container
 
 ### Lab 6: Create a VM using an ARM Template
+    az group deployment create -g MyResourceGroup --template-file azuredeploy.json \
+    --parameters "{ \"location\": { \"value\": \"westus\" } }"
 
 ### Lab 7: Azure DNS
 
