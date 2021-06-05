@@ -32,4 +32,36 @@ How to create
 
 Task :
 How to create a storage?
+
+
+### Lab 1: Work with Azure PowerShell 
+
+### Lab 2: VNet to Vnet Peering
+
+### Lab 3: Load Balancer
+
+### Lab 4: Migrate a Database to Azure
+
+### Lab 5: Backup a Database to a Blob Container
+
+### Lab 6: Create a VM using an ARM Template
+
+### Lab 7: Azure DNS
+
+### Lab 8: Azure Policy (Restrict Allowed Locations)
+
+### Lab 9: Azure Pipelines with Ansible
+
+### Lab 10: SQL on a Linux VM (IaaS)
+
+### Lab 11: SQL on a Windows VM (IaaS)
+
+### Lab 12: Elastic Pool Azure Databases (PaaS)
+
+### Lab 13: Express Route (Just an Idea)
+
+
+
+
+ 
  
