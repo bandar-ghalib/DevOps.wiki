@@ -1,3 +1,6 @@
+### CLI Commands:
+    az resource list --resource-group DevOps
+
 Task 1:
 How to create a storage account named DevOps2021?
 
@@ -37,7 +40,14 @@ How to create a storage?
     brew update && brew install azure-cli
     az login
 
+
+
+
+
+
 ### Lab 1: Work with Azure PowerShell 
+
+
 
 ### Lab 2: VNet to Vnet Peering
 
