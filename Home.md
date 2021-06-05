@@ -41,13 +41,7 @@ How to create a storage?
     az login
 
 
-
-
-
-
-### Lab 1: Work with Azure PowerShell 
-
-
+### Lab 1: Work with Azure PowerShell (Automation Account)
 
 ### Lab 2: VNet to Vnet Peering
 
