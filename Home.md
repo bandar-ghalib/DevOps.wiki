@@ -47,10 +47,10 @@ How to create a storage?
 
     Step 1: Invite a User to your AD Tenant (For Both Subscriptions)
     Step 2: Give Network Contributor role Access (IAM) to the Resource Group (For Both Subscriptions)
-    Step 3: Make sure the address spaces of both Vnet is not over lapping 
+    Step 3: Make sure the address spaces of both Vnets is not over lapping 
     Step 4: Create a peering A2B and include the resource ID of the Vnet of the other Subscription
     Step 5: From the other subscription Create a peering B2A
-    Step 6: Testing using ping for private IP addresses.
+    Step 6: Test using ping for private IP addresses.
 
 ### Lab 3: Load Balancer
 
