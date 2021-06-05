@@ -89,6 +89,8 @@ You can change the parameters in this file:
 
 ### Lab 13: Express Route (Just an Idea)
 
+### Lab 14: Install OMI Agent on Linux (Monitoring)
+
 
 
 
