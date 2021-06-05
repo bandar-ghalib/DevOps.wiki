@@ -34,6 +34,7 @@ Task :
 How to create a storage?
 
 ### Lab 0: Install Azure CLI on MacOS
+    brew update && brew install azure-cli
 
 ### Lab 1: Work with Azure PowerShell 
 
