@@ -140,7 +140,7 @@ You can change the parameters in this file:
 
     Step 4: Use SSMS to connect to the SQL Server on the Windows VM
 
-### Lab 12: Elastic Pool Azure Databases (PaaS)
+### Lab 12: Create Azure Key Vault
 
 ### Lab 13: Express Route (Just an Idea)
 
