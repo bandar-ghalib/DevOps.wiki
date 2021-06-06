@@ -1,5 +1,3 @@
-### CLI Commands:
-    az resource list --resource-group DevOps
 
 ###  Task 1: How to create a storage account named DevOps2021?
 
@@ -17,6 +15,8 @@
 
     Step 7: For replication select: Read-access geo-redundant storage (RA-GRS) Read-access geo-redundant storage (RA-GRS) maximizes availability for your storage account. RA-GRS provides read-only access to the data in the secondary location, in addition to geo-replication across two regions.
 
+### CLI Commands:
+    az resource list --resource-group DevOps
 
 ### Lab 0: Install Azure CLI on MacOS
     brew update && brew install azure-cli
