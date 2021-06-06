@@ -9,18 +9,14 @@
 
     Step 3: Select the subscription in which to create the storage account.
 
-    Step 4: Under the Resource group field, select corpdatalod8548984.
+    Step 4: Under the Resource group field, select DevOps2021.
 
-    Step 5: Enter a name for your storage account: corpdata8548984n1
+    Step 5: Enter a name for your storage account: DevOps2021ز
 
     Step 6: For Account kind select: General-purpose v2 accounts (recommended for most scenarios) General-purpose v2 accounts are recommended for most scenarios. General-purpose v2 accounts deliver the lowest per-gigabyte capacity prices for Azure Storage, as well as industry-competitive transaction prices.
 
     Step 7: For replication select: Read-access geo-redundant storage (RA-GRS) Read-access geo-redundant storage (RA-GRS) maximizes availability for your storage account. RA-GRS provides read-only access to the data in the secondary location, in addition to geo-replication across two regions.
 
-
-
-Task :
-How to create a storage?
 
 ### Lab 0: Install Azure CLI on MacOS
     brew update && brew install azure-cli
