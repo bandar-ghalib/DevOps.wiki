@@ -9,7 +9,7 @@
 
     Step 4: Under the Resource group field, select DevOps2021.
 
-    Step 5: Enter a name for your storage account: DevOps2021ز
+    Step 5: Enter a name for your storage account: DevOps2021.
 
     Step 6: For Account kind select: General-purpose v2 accounts (recommended for most scenarios) General-purpose v2 accounts are recommended for most scenarios. General-purpose v2 accounts deliver the lowest per-gigabyte capacity prices for Azure Storage, as well as industry-competitive transaction prices.
 
