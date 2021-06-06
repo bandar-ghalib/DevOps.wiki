@@ -116,7 +116,29 @@ You can change the parameters in this file:
 
 ### Lab 10: SQL on a Linux VM (IaaS)
 
+    Step 1: Navigate to Azure SQL
+
+    Step 2: Choose Free SQL Server on Ubuntu
+
+    Step 3: Create an Inbound rule to allow port 1433 
+            Go to the VM on Azure portal, under setting click on Networking,
+            Then add inbound rule to allow destination port 1433
+            Has to have higher priority than the DENYALLINBOUND rule
+
+    Step 4: Connect to the Ubuntu VM and run the following commands:
+
+          1. sudo /opt/mssql/bin/mssql-conf setup
+          2. sudo systemctl start mssql-server
+
 ### Lab 11: SQL on a Windows VM (IaaS)
+
+    Step 1: Navigate to Azure SQL
+   
+    Step 2: Choose and Create Free SQL Server License: SQL 2019 Developer on Windows Server 2019
+   
+    Step 3: Use the public IP address to remotely connect to the VM. (Use remote desktop connection)
+
+    Step 4: Use SSMS to connect to the SQL Server on the Windows VM
 
 ### Lab 12: Elastic Pool Azure Databases (PaaS)
 
