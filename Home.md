@@ -95,6 +95,20 @@
 ### Lab 8: Azure Policy (Restrict Allowed Locations)
 
 ### Lab 9: Azure Pipelines with Ansible
+[Run Anisble Playbook From Azure Devops Release Pipeline](https://dzone.com/articles/run-anisble-playbook-from-azure-devops-release-pip)
+
+    1) Create New Release Pipeline ( I am creating a new Release pipeline with an empty job).
+
+    2) Add Artifacts in Release Pipeline Job
+
+    3) Upload and Configure Secure Key in Stage 1 for Ansible-Playbook Authentication
+
+    4) Change File Permission
+
+    5) Add and Configure the Ansible Task
+
+    6) Save the Release Pipeline and Create a Release To Run the Playbook
+
 
 ### Lab 10: SQL on a Linux VM (IaaS)
 
