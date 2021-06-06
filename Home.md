@@ -52,7 +52,7 @@ How to create a storage?
     Step 5: From the other subscription Create a peering B2A
     Step 6: Test using ping for private IP addresses.
 
-### Lab 3: Load Balancer
+### Lab 3: Load Balancer to Distribute Traffic on Two Webservers
 
 ### Lab 4: Migrate a Database to Azure
 
