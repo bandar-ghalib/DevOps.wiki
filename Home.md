@@ -82,7 +82,7 @@
 
     cat azuredeploy.json
 
-You can change the parameters in this file:
+**You can change the parameters in this file:**
     
     cat azuredeploy.parameters.json
 
