@@ -52,7 +52,33 @@ How to create a storage?
     Step 5: From the other subscription Create a peering B2A
     Step 6: Test using ping for private IP addresses.
 
-### Lab 3: Load Balancer to Distribute Traffic on Two Webservers
+### Lab 3: Create a Load Balancer to distribute Traffic to two webservers 🥇
+ 
+    Prerequisites: Create the following three virtual machines (all Ubuntu and in the same Vnet)
+    1. Create a virtual machine named jumpbox that will have a public IP address  
+    2. Create a virtual machine named webserver1 that will NOT have a public IP address (only private)
+    3. Create a virtual machine named webserver2 that will NOT have a public IP address (only private)
+
+    Step 1: On Azure, navigate to webserver1 and allow inbound port 80
+    Step 2: On Azure, navigate to webserver2 and allow inbound port 80
+    Step 3: Connect to jumpbox (using the public IP) and then SSH to webserver1 (using the private IP address)
+    Step 4: Become root by running the following command:
+           sudo su -
+    Step 5: Install Apache WebServer using the following command:
+           apt-get install -y apache2
+    Step 6: Run the following command to edit index.html:
+           echo "I am Web Server One" > /var/www/html/index.html
+    Step 7: Repeat Step 3, 4, 5, and 6 but use webserver2 this time around 
+           when repeating Step 6, run the following command instead:
+           echo "I am Web Server Two" > /var/www/html/index.html
+    Step 8: On Azure, Create a Public Load Balancer named PLB1
+    Step 9: From PLB1, create a Health Probe named probe1 (Use protocol TCP & Port 80)
+    Step 10: From PLB1, create a Backend Pool named bpool that includes choose webserver1 and webserver2 virtual machines
+    Step 11: From PLB1, create a load balancing rule named loadbrule1 (use TCP Protocol, Port 80, Backend Port 80, and probe1)
+    Step 12: On your browser, type in the public IP address of your load balancer PLB1 and hit Enter.
+             Hint: Use Incognito Mode 
+             Sometimes you will see a response from webserver1 and other times you will get a response from webserver2
+             That means, the load balancer is working!!!! 💯 
 
 ### Lab 4: Migrate a Database to Azure
 
