@@ -1,8 +1,7 @@
 ### CLI Commands:
     az resource list --resource-group DevOps
 
-###  Task 1:
-How to create a storage account named DevOps2021?
+###  Task 1: How to create a storage account named DevOps2021?
 
     Step 1: In the Azure portal, click All services. In the list of resources, type Storage Accounts. As you begin typing, the list filters based on your input. Select Storage Accounts.
 
