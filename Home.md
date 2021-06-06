@@ -16,7 +16,7 @@
     Step 7: For replication select: Read-access geo-redundant storage (RA-GRS) Read-access geo-redundant storage (RA-GRS) maximizes availability for your storage account. RA-GRS provides read-only access to the data in the secondary location, in addition to geo-replication across two regions.
 
 ### Git Commands 
-    "Example 1"
+**"Example 1"**
     echo "# devops" >> README.md
     git init
     git add README.md
@@ -25,7 +25,7 @@
     git remote add origin https://github.com/kabary/devops.git
     git push -u origin main
 
-    "Example 2"
+**"Example 2"**
     #git checkout br2
     #git branch
     #touch file7
