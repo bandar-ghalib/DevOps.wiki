@@ -256,6 +256,12 @@
 ### Lab 13: Express Route (Just an Idea)
 
 ### Lab 14: Install OMI Agent on Linux (Monitoring)
+    step 1: Create a new Log Analytics workspace.
+    step 2: click on Log Analytics workspaces and choose virtual machine.
+    step 3: choose the virtual machine and click on connect.
+    step 4: ssh to the virtual machine and type ps -e | grep agent to see the omsagent installed.
+
+
 
 ### Lab 15: Implement Disaster Recovery for a Linux VM
 
