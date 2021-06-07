@@ -264,7 +264,7 @@
 ### Lab 12: Create Azure Key Vault
 
 ### Lab 13: Express Route (Just an Idea)
-![Configuration](https://ibb.co/vwWg6hD)
+![Configuration](https://i.ibb.co/8KwTLbX/Snip20210606-223.png)
 
 
 
