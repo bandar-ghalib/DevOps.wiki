@@ -319,5 +319,70 @@
     Step 6: Do an Actual FailOver! 🦝 
 
 
+ ### Lab 15: Azure PowerShell Tutorial
+
+    1. What are the types of azure powershell “Two basic Module bundles”?
+    AzureRm						“Old Version”
+    Az  (new modules; recommended)		“New Version”
+
+    2. What is Powershell ISE?
+    Windows PowerShell Integrated Scripting Environment (ISE)
+
+    3. PowerShell in Visual Studio Code
+    https://code.visualstudio.com/docs/languages/powershell
+
+    4. To run Shell azure
+
+    5. How to install Az and modules?
+    Install-Module Az -Force -AllowClobber
+    Import-Module Az
+
+    6.How to show commande?
+   (Shortcut to show the list control + space)
+
+    7. How to connect to Azure?
+    connect-AzAccount
+
+    8. How to show what kind of environment you are login right now?
+    Get-AzContext
+
+    9. How to show the type of your subscription?
+    Select-AzSubscription -Subscription “Visual Studio Enterprise - MPN”
+
+    10. How to list all the resource groups?
+    Get-AzResourceGroup 
+
+    11. How to list all the resource groups in a format way?
+    Get-AzResourceGroup | format-Table
+    Get-AzResourceGroup | format-List
+    Get-AzResourceGroup | format-Wide
+
+    12. How to export your result to csv format?
+    Get-AzResourceGroup | Export-Csv
+
+    13. How to show a pop window on your screen?
+    Get-AzResourceGroup | Out-GridView
+    Get-AzResourceGroup | Out-GridView -PassThru
+
+    14. How to use select to show specific results or a subset of azure resource group?
+    Get-AzResourceGroup | select ResourceGroupName, Location 
+
+    15. How to filter your result in azure powershell?
+    Get-AzResourceGroup | Where-Object { $_.Location -eq ‘northeurope’ } 
+    Get-AzResourceGroup | Where-Object { $_.Location -eq ‘northeurope’ }  | select ResourceGroupName, Location 
+
+    16. How to create a new resource group?
+    New-AzResourceGroup -Name amdemo -Location ‘North Europe’
+
+    17. How to create a new Virtual Machine?
+    New-AzVM -ResourceGroupName amdemo -Location ‘North Europe’ -Name vmdemo -Image UbuntuLTS 
  
+    18. How to create 10 storage using Visual Studio Code or powershell?
+    #rg = “amdemo”
+    for ($i in 1...10) {
+     New-AzStorageAccount -ResourceGroupName $rg -Name “amdemostorage$i”  -SkuName Standard_LRS  -Location ‘North Europe’ -AsJob
+    }
+
+     ***** -AsJob is to the command in the background *****
+
  
