@@ -126,6 +126,10 @@
 
 
 ### Lab 1: Work with Azure PowerShell (Automation Account)
+    
+
+
+
 
 ### Lab 2: VNetA to VnetB Peering (Across Different Subscriptions)
 
