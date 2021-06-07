@@ -130,7 +130,8 @@
     Step 1: Create an Automation Account
     Step 2: Create a PowerShell Runbook
     Step 3: Save and then you can test using the "Test Pane"
-    Step 4: Link it to a schedule (Create it first)
+    Step 4: Publish the runbook (to become available)
+    Step 5: Link it to a schedule (Create it first)
 
     $connectionName = "AzureRunAsConnection"
     try
