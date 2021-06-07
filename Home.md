@@ -252,6 +252,7 @@
 
 ### Lab 14: Install OMI Agent on Linux (Monitoring)
 
+### Lab 15: Implement Disaster Recovery for a Linux VM
 
 
 
