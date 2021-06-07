@@ -264,6 +264,9 @@
 ### Lab 12: Create Azure Key Vault
 
 ### Lab 13: Express Route (Just an Idea)
+![Configuration](https://ibb.co/vwWg6hD)
+
+
 
 ### Lab 14: Install OMI Agent on Linux (Monitoring)
     step 1: Create a new Log Analytics workspace.
