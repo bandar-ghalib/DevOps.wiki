@@ -1,6 +1,7 @@
 ###  Vertical Scaling vs Horizontal Scaling cloud
-    When you scale vertically, it's often called scaling up or down. When you scale horizontally, you are scaling out or in. Cloud Vertical 
-    Scaling refers to adding more CPU, memory, or I/O resources to an existing server, or replacing one server with a more powerful
+    When you scale vertically, it's often called scaling up or down. When you scale horizontally, you are scaling out or in. 
+    Cloud Vertical Scaling refers to adding more CPU, memory, or I/O resources to an existing server, or replacing one server with a more 
+    powerful.
 
 ![vertical scaling vs horizontal scaling cloud](https://www.section.io/assets/images/blog/featured-images/horizontal-vs-vertical-scaling-diagram.png)
 
