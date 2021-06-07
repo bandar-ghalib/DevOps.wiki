@@ -159,6 +159,13 @@
              That means, the load balancer is working!!!! 💯 
 
 ### Lab 4: Migrate a Database to Azure
+    step 1: We need to create a new azure sql database "single database"
+    step 2: You can download DMA (Data Migration Assistant) 
+    step 3: Use DMA to migrate local database to Azure
+
+    *** Option 2: You can right click --> Tasks --> Deploy Database to Azure ***
+    *** Option 3: Use DMS (Data Migration Services) ***
+
 
 ### Lab 5: Backup a Database to a Blob Container
 
