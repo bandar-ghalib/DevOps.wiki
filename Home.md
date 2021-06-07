@@ -78,9 +78,13 @@
 
      15. How do you resolve a git conflict?
      [Resolve a git conflict](https://opensource.com/article/20/4/git-merge-conflict)
-     Git can handle most merges on its own with automatic merging features. A conflict arises when two separate branches have made edits to the same line in a file, or when a file has been deleted in one branch but edited in the other. Conflicts will most likely happen when working in a team environment.
+     Git can handle most merges on its own with automatic merging features. A conflict arises when two separate branches have made edits to 
+     the same line in a file, or when a file has been deleted in one branch but edited in the other. Conflicts will most likely happen when 
+     working in a team environment.
 
-Git gives a clue to resolving conflicts in its error message. It says Merge conflict in [filename1], so you know there is a problem with that file. Then it says fix conflicts and then commit the result, so if you follow directions, edit the file, then commit it, everything should work fine
+    Git gives a clue to resolving conflicts in its error message. It says Merge conflict in [filename1], so you know there is a problem with 
+    that file. Then it says fix conflicts and then commit the result, so if you follow directions, edit the file, then commit it, everything 
+    should work fine
 
 
     **"Example 1"**
