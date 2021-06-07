@@ -202,7 +202,12 @@
 
 ### Lab 7: Azure DNS
 
-### Lab 8: Azure Policy (Restrict Allowed Locations)
+### Lab 8: Create an Azure Policy to Only Restrict Deployments to Canada Central
+
+    Solution:
+    Step 1: Create a new Azure Policy Definition (Allowed Locations)
+    Step 2: Assign in to a Resource Group (For Example: DP300)
+    Step 3: Test the Policy by trying to deploy a resource outside Canada Central
 
 ### Lab 9: Azure Pipelines with Ansible
 [Run Ansible Playbook From Azure Devops Release Pipeline](https://dzone.com/articles/run-anisble-playbook-from-azure-devops-release-pip)
