@@ -1,3 +1,4 @@
+![vertical scaling vs horizontal scaling cloud](https://www.section.io/assets/images/blog/featured-images/horizontal-vs-vertical-scaling-diagram.png)
 
 ###  Task 1: How to create a storage account named DevOps2021?
 
