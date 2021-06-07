@@ -200,16 +200,14 @@
 
 
 
-### Lab 7: Azure DNS
-
-### Lab 8: Create an Azure Policy to Only Restrict Deployments to Canada Central
+### Lab 7: Create an Azure Policy to Only Restrict Deployments to Canada Central
 
     Solution:
     Step 1: Create a new Azure Policy Definition (Allowed Locations)
     Step 2: Assign in to a Resource Group (For Example: DP300)
     Step 3: Test the Policy by trying to deploy a resource outside Canada Central
 
-### Lab 9: Azure Pipelines with Ansible
+### Lab 8: Azure Pipelines with Ansible
 [Run Ansible Playbook From Azure Devops Release Pipeline](https://dzone.com/articles/run-anisble-playbook-from-azure-devops-release-pip)
 
     1) Create New Release Pipeline ( I am creating a new Release pipeline with an empty job).
@@ -225,7 +223,7 @@
     6) Save the Release Pipeline and Create a Release To Run the Playbook
 
 
-### Lab 10: SQL on a Linux VM (IaaS)
+### Lab 9: SQL on a Linux VM (IaaS)
 
     Step 1: Navigate to Azure SQL
 
@@ -241,7 +239,7 @@
           1. sudo /opt/mssql/bin/mssql-conf setup
           2. sudo systemctl start mssql-server
 
-### Lab 11: SQL on a Windows VM (IaaS)
+### Lab 10: SQL on a Windows VM (IaaS)
 
     Step 1: Navigate to Azure SQL
    
@@ -250,6 +248,8 @@
     Step 3: Use the public IP address to remotely connect to the VM. (Use remote desktop connection)
 
     Step 4: Use SSMS to connect to the SQL Server on the Windows VM
+
+### Lab 11: Azure DNS
 
 ### Lab 12: Create Azure Key Vault
 
