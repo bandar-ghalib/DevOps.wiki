@@ -338,7 +338,7 @@
     Import-Module Az
 
     6.How to show commande?
-   (Shortcut to show the list control + space)
+      (Shortcut to show the list control + space)
 
     7. How to connect to Azure?
     connect-AzAccount
