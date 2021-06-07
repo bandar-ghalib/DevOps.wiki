@@ -119,7 +119,7 @@
 ### Lab 8: Azure Policy (Restrict Allowed Locations)
 
 ### Lab 9: Azure Pipelines with Ansible
-[Run Anisble Playbook From Azure Devops Release Pipeline](https://dzone.com/articles/run-anisble-playbook-from-azure-devops-release-pip)
+[Run Ansible Playbook From Azure Devops Release Pipeline](https://dzone.com/articles/run-anisble-playbook-from-azure-devops-release-pip)
 
     1) Create New Release Pipeline ( I am creating a new Release pipeline with an empty job).
 
