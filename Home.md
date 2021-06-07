@@ -73,7 +73,8 @@
      # git checkout main
      # git branch
 
-      14. Git blame (Only operates on individual files, very good tracking command for Git. git blame shows the author information of each line of the roject's last modified source file)
+      14. Git blame (Only operates on individual files, very good tracking command for Git. git blame shows the author information of each 
+      line of the roject's last modified source file)
       # git blame <file-name>
 
      15. How do you resolve a git conflict?
@@ -82,9 +83,9 @@
      the same line in a file, or when a file has been deleted in one branch but edited in the other. Conflicts will most likely happen when 
      working in a team environment.
 
-    Git gives a clue to resolving conflicts in its error message. It says Merge conflict in [filename1], so you know there is a problem with 
-    that file. Then it says fix conflicts and then commit the result, so if you follow directions, edit the file, then commit it, everything 
-    should work fine
+     Git gives a clue to resolving conflicts in its error message. It says Merge conflict in [filename1], so you know there is a problem with 
+     that file. Then it says fix conflicts and then commit the result, so if you follow directions, edit the file, then commit it, everything 
+     should work fine
 
 
     **"Example 1"**
