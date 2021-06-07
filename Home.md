@@ -320,6 +320,7 @@
 
 
  ### Lab 15: Azure PowerShell Tutorial
+[Azure PowerShell Tutorial](https://www.youtube.com/watch?v=LbGNQVbb_VI&ab_channel=AdamMarczak-AzureforEveryone)
 
     1. What are the types of azure powershell “Two basic Module bundles”?
     AzureRm						“Old Version”
@@ -329,8 +330,8 @@
     Windows PowerShell Integrated Scripting Environment (ISE)
 
     3. PowerShell in Visual Studio Code
-    https://code.visualstudio.com/docs/languages/powershell
-
+      https://code.visualstudio.com/docs/languages/powershell
+     
     4. To run Shell azure
 
     5. How to install Az and modules?
