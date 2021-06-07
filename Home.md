@@ -167,7 +167,14 @@
     *** Option 3: Use DMS (Data Migration Services) ***
 
 
-### Lab 5: Backup a Database to a Blob Container
+## Lab 5: Create a Database Backup to a Blob Container (Backup to URL / IaaS)
+    Solution:
+    Step 1: Create a Storage Account
+    Step 2: Create a a Container (Blob)
+    Step 3: Navigate to your Container and Under Settings, Click on Shared Access Signature (SAS)
+    Step 4: Generate SAS Token and URL
+    Step 5: Choose any Database on sqlonvm1 and Backup to the Container using the SAS URL
+    Step 6: Observe the Database is backed up in your blob container.
 
 ### Lab 6: Create a VM using an ARM Template
     az group deployment create -g MyResourceGroup --template-file azuredeploy.json \
