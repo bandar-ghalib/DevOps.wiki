@@ -36,6 +36,7 @@
 
     5. Git add ( To add new files)
     # git add file(s) or to add all 
+    # git add file1.txt
     # git add .
 
     6. Git push (to upload local repository content to a remote repository)
@@ -158,11 +159,6 @@
     } 
 
     Restart-AzureRmVM -ResourceGroupName DevOps -Name vm1
-
-
-
-
-
 
 
 ### Lab 2: VNetA to VnetB Peering (Across Different Subscriptions)
