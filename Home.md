@@ -132,31 +132,34 @@
     Step 3: Save and then you can test using the "Test Pane"
     Step 4: Link it to a schedule (Create it first)
 
-`$connectionName = "AzureRunAsConnection"`
-`try`
-`{`
-    `# Get the connection "AzureRunAsConnection "`
-    `$servicePrincipalConnection=Get-AutomationConnection -Name $connectionName         `
+    $connectionName = "AzureRunAsConnection"
+    try
+    {
+        # Get the connection "AzureRunAsConnection "
+        $servicePrincipalConnection=Get-AutomationConnection -Name $connectionName         
 
-    `"Logging in to Azure..."`
-    `Add-AzureRmAccount ``
-        `-ServicePrincipal ``
-        `-TenantId $servicePrincipalConnection.TenantId ``
-        `-ApplicationId $servicePrincipalConnection.ApplicationId ``
-        `-CertificateThumbprint $servicePrincipalConnection.CertificateThumbprint `
-`}`
-`catch {`
-    `if (!$servicePrincipalConnection)`
-    `{`
-        `$ErrorMessage = "Connection $connectionName not found."`
-        `throw $ErrorMessage`
-    `} else{`
-        `Write-Error -Message $_.Exception`
-        `throw $_.Exception`
-    `}`
-`}`
+        "Logging in to Azure..."
+        Add-AzureRmAccount `
+            -ServicePrincipal `
+            -TenantId $servicePrincipalConnection.TenantId `
+            -ApplicationId $servicePrincipalConnection.ApplicationId `
+            -CertificateThumbprint $servicePrincipalConnection.CertificateThumbprint 
+    }
+    catch {
+         if (!$servicePrincipalConnection)
+         {
+             $ErrorMessage = "Connection $connectionName not found."
+              throw $ErrorMessage
+    } else{
+              Write-Error -Message $_.Exception
+              throw $_.Exception
+          }
+    } 
 
-`Restart-AzureRmVM -ResourceGroupName DevOps -Name vm1`
+    Restart-AzureRmVM -ResourceGroupName DevOps -Name vm1
+
+
+
 
 
 
