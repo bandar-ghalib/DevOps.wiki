@@ -16,6 +16,73 @@
     Step 7: For replication select: Read-access geo-redundant storage (RA-GRS) Read-access geo-redundant storage (RA-GRS) maximizes availability for your storage account. RA-GRS provides read-only access to the data in the secondary location, in addition to geo-replication across two regions.
 
 ### Git Commands 
+    1. Git init (To create a new repo) (Create a new repo (locally) 
+    # git init
+
+    2. Git clone (To clone a repo)
+    # git clone https://github.com/kabary/devops
+
+    3. Git log (To show history of commits)
+    # git log
+
+    4. Git commit (To commit changes)
+    # git commit -m “A new File has been added”
+
+    5. Git add ( To add new files)
+    # git add file(s) or to add all 
+    # git add .
+
+    6. Git push (to upload local repository content to a remote repository)
+    # git push origin main 
+
+    7. Git pull (to update the local version of a repository from a remote)
+    # git pull 
+
+    8. Git stash (Save commits for later)
+    # touch file99
+    # git add file99
+    # git status
+    # git stash
+    # git status 
+    # git stash pop
+    # git status
+
+    9. Git diff (To compare commit, branches, files, and more, often used with got log and git status)
+     To view differences between two commits
+     # git diff commit-id1 commit-id2
+     You get the commit id from the git log.
+
+    10. Git merge (Merge two branches together)
+     # git merge br1
+     # git merge origin/br2
+
+     11. Git branch 
+     (To create a new branch)
+     # git branch newbranch
+     (To delete a branch)
+     # git branch -D branch_name
+     # git remote -v
+     # git push -u <remote> <branch-name>
+
+     12. Git remote ( to show you what are you connected to)
+     # git remote -v (to see your remote repo)
+     
+     13. Git checkout (to switch between branches)
+     # git checkout branch_name
+     # git branch br2
+     # git checkout main
+     # git branch
+
+      14. Git blame (Only operates on individual files, very good tracking command for Git. git blame shows the author information of each line of the roject's last modified source file)
+      # git blame <file-name>
+
+     15. How do you resolve a git conflict?
+     [Resolve a git conflict](https://opensource.com/article/20/4/git-merge-conflict)
+     Git can handle most merges on its own with automatic merging features. A conflict arises when two separate branches have made edits to the same line in a file, or when a file has been deleted in one branch but edited in the other. Conflicts will most likely happen when working in a team environment.
+
+Git gives a clue to resolving conflicts in its error message. It says Merge conflict in [filename1], so you know there is a problem with that file. Then it says fix conflicts and then commit the result, so if you follow directions, edit the file, then commit it, everything should work fine
+
+
     **"Example 1"**
     #echo "# devops" >> README.md
     #git init
