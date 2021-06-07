@@ -263,10 +263,15 @@
     step 3: choose the virtual machine and click on connect.
     step 4: ssh to the virtual machine and type ps -e | grep agent to see the omsagent installed.
 
+### Lab 15: Implement a Disaster Recovery Solution for a Linux VM
 
-
-### Lab 15: Implement Disaster Recovery for a Linux VM
-
+    Solution:
+    Step 1: Navigate to VM1 Virtual Machine.
+    Step 2: Under Operations, Select Disaster Recovery
+    Step 3: From Basics > Target region, select the target region.
+    Step 4: Select Review + Start replication.
+    Step 5: Do a Test FailOver
+    Step 6: Do an Actual FailOver! 🦝 
 
 
  
