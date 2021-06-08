@@ -6,7 +6,7 @@
     5. What is Azure Spot prices? 
     6. What are reserved instances? 
     7. What are Azure boards?
-    8. What are Azure Architect? 
+    8. What are Azure Artifacts? 
     9. What is the difference between public and private preview?
     10. What is Azure Monitor and how do you use it?
     11. What is BYOL (Bring your Own License)? 
