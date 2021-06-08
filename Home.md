@@ -309,6 +309,9 @@
     Step 4: Use SSMS to connect to the SQL Server on the Windows VM
 
 ### Lab 11: Azure DNS
+[DNS](https://docs.microsoft.com/en-us/azure/dns/private-dns-getstarted-portal#:~:text=To%20start%20hosting%20your%20domain,resolve%20records%20within%20the%20zone.)
+
+
 
 ### Lab 12: Create an Ubuntu VM with a Customer Managed Key (Azure Key Vault)
 
