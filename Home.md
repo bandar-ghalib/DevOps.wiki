@@ -13,6 +13,7 @@
     12. What is BYOK (Bring your Own Key)?
     13. What is BYOI (Bring your Own Image)?
     14. What is Azure Market Place?
+    15. What is the difference between Azure Load Balancer and Azure Traffic Manager?
 
 ###  Vertical Scaling vs Horizontal Scaling cloud
     When you scale vertically, it's often called scaling up or down. When you scale horizontally, you are scaling out or in. 
