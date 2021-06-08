@@ -315,7 +315,7 @@
     Step 6: Do an Actual FailOver! 🦝 
 
 
- ### Lab 15: Azure PowerShell Tutorial
+ ### Lab 16: Azure PowerShell Tutorial
 [Azure PowerShell Tutorial](https://www.youtube.com/watch?v=LbGNQVbb_VI&ab_channel=AdamMarczak-AzureforEveryone)
 
     1. What are the types of azure powershell “Two basic Module bundles”?
