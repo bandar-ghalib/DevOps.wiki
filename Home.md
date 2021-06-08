@@ -309,9 +309,15 @@
     Step 4: Use SSMS to connect to the SQL Server on the Windows VM
 
 ### Lab 11: Azure DNS
-[DNS](https://docs.microsoft.com/en-us/azure/dns/private-dns-getstarted-portal#:~:text=To%20start%20hosting%20your%20domain,resolve%20records%20within%20the%20zone.)
+[Quickstart: Create an Azure private DNS zone using the Azure portal](https://docs.microsoft.com/en-us/azure/dns/private-dns-getstarted-portal#:~:text=To%20start%20hosting%20your%20domain,resolve%20records%20within%20the%20zone.)
 
-
+    step 1: create a virtual machine.
+    step 2: create a private DNS zones; for example, pzone.ism.com
+    step 3: add a record set "name" and "Type" 
+     A - Alias record to IPv4 address
+     CNAME - Link your subdomain to another record.
+     TXT - Text record type
+    step 4: under Settings add Virtual network links "link to the virtual network".
 
 ### Lab 12: Create an Ubuntu VM with a Customer Managed Key (Azure Key Vault)
 
