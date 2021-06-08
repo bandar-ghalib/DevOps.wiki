@@ -1,4 +1,4 @@
-### Common Questions 
+### Common Azure Questions 
     1. What is a service endpoint? Why do you use it?
     2. What is an Azure Function App? 
     3. What is an Azure Webhook?
@@ -16,7 +16,11 @@
     15. What is the difference between Azure Load Balancer and Azure Traffic Manager?
     16. What is the differences between Azure Active Directory (AAD) vs Active Directory (AD)?
     17. What is the difference between DNS Zones and Private DNS Zone?
-
+    18. What is the difference between a Subscription and an Organization in Azure?
+    19. Give three examples of Cloud Deployment Models in Azure.
+    20. What are Event Hubs, Event Grids, and Log Analytics
+    21. What is Azure Service Bus?
+   
 ###  Vertical Scaling vs Horizontal Scaling cloud
     When you scale vertically, it's often called scaling up or down. When you scale horizontally, you are scaling out or in. 
     Cloud Vertical Scaling refers to adding more CPU, memory, or I/O resources to an existing server, or replacing one server with a more 
