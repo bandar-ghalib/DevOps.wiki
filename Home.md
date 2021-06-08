@@ -308,6 +308,10 @@
 ### Lab 11: Azure DNS
 
 ### Lab 12: Create Azure Key Vault
+    $ az keyvault secret show --name "mysecret" --vault-name "ismvault" --query "value"
+    
+
+
 
 ### Lab 13: Express Route (Just an Idea)
 ![Configuration](https://i.ibb.co/8KwTLbX/Snip20210606-223.png)
