@@ -9,6 +9,10 @@
     8. What are Azure Architect? 
     9. What is the difference between public and private preview?
     10. What is Azure Monitor and how do you use it?
+    11. What is BYOL (Bring your Own License)? 
+    12. What is BYOK (Bring your Own Key)?
+    13. What is BYOI (Bring your Own Image)?
+    14. What is Azure Market Place?
 
 ###  Vertical Scaling vs Horizontal Scaling cloud
     When you scale vertically, it's often called scaling up or down. When you scale horizontally, you are scaling out or in. 
