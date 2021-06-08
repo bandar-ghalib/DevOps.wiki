@@ -20,6 +20,7 @@
     19. Give three examples of Cloud Deployment Models in Azure.
     20. What are Event Hubs, Event Grids, and Log Analytics
     21. What is Azure Service Bus?
+    22. What is Microsoft Azure Data Box?
    
 ###  Vertical Scaling vs Horizontal Scaling cloud
     When you scale vertically, it's often called scaling up or down. When you scale horizontally, you are scaling out or in. 
