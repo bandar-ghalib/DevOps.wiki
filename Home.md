@@ -1,3 +1,15 @@
+### Common Questions 
+    1. What is a service endpoint? Why do you use it?
+    2. What is an Azure Function App? 
+    3. What is an Azure Webhook?
+    4. What is the differences between ExpressRoute and VPN Gateway?
+    5. What is Azure Spot prices? 
+    6. What are reserved instances? 
+    7. What are Azure boards?
+    8. What are Azure Architect? 
+    9. What is the difference between public and private preview?
+    10. What is Azure Monitor and how do you use it?
+
 ###  Vertical Scaling vs Horizontal Scaling cloud
     When you scale vertically, it's often called scaling up or down. When you scale horizontally, you are scaling out or in. 
     Cloud Vertical Scaling refers to adding more CPU, memory, or I/O resources to an existing server, or replacing one server with a more 
