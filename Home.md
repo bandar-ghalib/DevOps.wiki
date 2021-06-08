@@ -307,11 +307,19 @@
 
 ### Lab 11: Azure DNS
 
-### Lab 12: Create Azure Key Vault
-    $ az keyvault secret show --name "mysecret" --vault-name "ismvault" --query "value"
-    
+### Lab 12: Create an Ubuntu VM with a Customer Managed Key (Azure Key Vault)
 
+    az keyvault secret show --name "ExamplePassword" --vault-name "<your-unique-keyvault-name>" --query "value"
 
+    Step 1: Create an Azure Key Vault
+
+    Step 2: Grant the "Key Vault Administrator" Role to your account from IAM (Access Control)
+
+    Step 3: Generate a new key
+
+    Step 4: Create a Disk Encryption Set
+
+    Step 5: Use the Disk Encryption Set that created from the previous step to create the Windows 2019 Datacenter VM 
 
 ### Lab 13: Express Route (Just an Idea)
 ![Configuration](https://i.ibb.co/8KwTLbX/Snip20210606-223.png)
