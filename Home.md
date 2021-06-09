@@ -364,7 +364,7 @@
 [Azure PowerShell Tutorial](https://www.youtube.com/watch?v=LbGNQVbb_VI&ab_channel=AdamMarczak-AzureforEveryone)
 
     1. What are the types of azure powershell “Two basic Module bundles”?
-    AzureRm						“Old Version”
+    AzureRm					“Old Version”
     Az  (new modules; recommended)		“New Version”
 
     2. What is Powershell ISE?
