@@ -141,6 +141,15 @@
     #git push -u https://github.com/kabary/devops
     #git status
 
+   **"Example 3"**
+    #git status
+    #git add *.sh
+    #git status
+    #git commit -m "Adding all RHCE files" 
+    #git status 
+    #git push -u origin main
+    #git status
+
 
 ### CLI Commands:
     az resource list --resource-group DevOps
